@@ -1,0 +1,17 @@
+{
+  "name": "cstracker-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot Steam qui transforme un code de partage CS2 en lien de démo",
+  "scripts": {
+    "login": "node login.js"
+  },
+  "dependencies": {
+    "globaloffensive": "^3.3.0",
+    "globaloffensive-sharecode": "^1.1.1",
+    "steam-user": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
