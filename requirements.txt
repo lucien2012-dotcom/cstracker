@@ -1,0 +1,5 @@
+Flask>=3.0,<4
+requests>=2.31
+demoparser2>=0.42,<1
+zstandard>=0.22
+gunicorn>=22 ; sys_platform != "win32"
